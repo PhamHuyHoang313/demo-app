@@ -1,0 +1,14 @@
+{
+    "name": "app-demo-backend",
+    "version": "1.0.0",
+    "description": "Demo backend",
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js"
+    },
+    "author": "Michael",
+    "license": "ISC",
+    "dependencies": {
+        "express": "^4.19.2"
+    }
+}
